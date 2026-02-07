@@ -1,0 +1,28 @@
+.buttons{
+  position:relative;
+  height:160px;
+}
+
+/* YES stays centered */
+#yes{
+  background:#ff2d55;
+  color:white;
+  font-size:28px;
+  padding:20px 60px;
+  left:50%;
+  transform:translateX(-50%);
+  z-index:2;
+}
+
+/* NO starts far from YES */
+#no{
+  background:#ddd;
+  color:#333;
+  font-size:14px;
+  padding:10px 26px;
+  position:absolute;
+  left:70%;
+  top:100px;
+  z-index:1;
+  transition:transform 0.15s ease;
+}
